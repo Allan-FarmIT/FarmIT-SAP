@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farm IT - Install Mobile App</title>
+    <style>
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #059669, #10b981);
+            color: white; 
+            text-align: center; 
+            padding: 20px;
+            margin: 0;
+        }
+        .container { 
+            max-width: 400px; 
+            margin: 0 auto;
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 30px;
+            backdrop-filter: blur(10px);
+        }
+        .logo { 
+            font-size: 4rem; 
+            margin-bottom: 20px; 
+        }
+        h1 { 
+            margin-bottom: 10px;
+            font-size: 2rem;
+        }
+        .install-btn {
+            background: #fff;
+            color: #059669;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 25px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            margin: 10px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: transform 0.2s;
+        }
+        .install-btn:hover {
+            transform: scale(1.05);
+        }
+        .features {
+            text-align: left;
+            margin: 20px 0;
+        }
+        .feature-item {
+            margin: 8px 0;
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🌱</div>
+        <h1>Farm IT</h1>
+        <p>Agricultural Platform for Kenyan Farmers</p>
+        
+        <a href="https://ddb35d14-7e45-4ca0-8b9a-8afc80839ef8-00-1mis61z1r1xiu.worf.replit.dev" class="install-btn">
+            📱 Open Farm IT App
+        </a>
+        
+        <div class="features">
+            <h3>Features:</h3>
+            <div class="feature-item">✓ Crop Management</div><div class="feature-item">✓ Market Prices</div><div class="feature-item">✓ Weather Data</div><div class="feature-item">✓ Disease Detection</div><div class="feature-item">✓ Farmer Social Network</div><div class="feature-item">✓ Agricultural Advisory</div>
+        </div>
+        
+        <p style="font-size: 0.9rem; opacity: 0.8; margin-top: 30px;">
+            Add this page to your home screen for easy access
+        </p>
+    </div>
+    
+    <script>
+        // Auto-redirect to main app after 3 seconds
+        setTimeout(() => {
+            window.location.href = 'https://ddb35d14-7e45-4ca0-8b9a-8afc80839ef8-00-1mis61z1r1xiu.worf.replit.dev';
+        }, 3000);
+        
+        // Show install prompt if available
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/sw.js');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+Name,GPS Point 1 Lat,GPS Point 1 Lng,County
+Test Empty Lat,,35,Nairobi
+Test Empty Lng,-1.29,,Nakuru  
+Test Both Empty,,,Embu
+Test Valid Coords,-1.29,36.82,Kiambu

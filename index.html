@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Basic Meta Tags -->
+    <title>Farm IT - Agricultural Intelligence Platform</title>
+    <meta name="description" content="Comprehensive agricultural support platform for Kenyan farmers with intelligent crop management, market insights, and soil analytics." />
+    <meta name="keywords" content="agriculture, farming, Kenya, crop management, soil analysis, market prices, farm technology" />
+    <meta name="author" content="Farm IT" />
+    
+    <!-- Theme Colors -->
+    <meta name="theme-color" content="#4CAF50" />
+    <meta name="msapplication-navbutton-color" content="#4CAF50" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    
+    <!-- PWA Icons and Manifest -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/farm-it-logo-192.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/icons/farm-it-logo-192.png" />
+    <link rel="apple-touch-icon" href="/icons/farm-it-logo-192.png" />
+    <link rel="apple-touch-icon" sizes="152x152" href="/icons/farm-it-logo-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/farm-it-logo-192.png" />
+    <link rel="apple-touch-icon" sizes="167x167" href="/icons/farm-it-logo-192.png" />
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+    
+    <!-- Apple PWA Meta Tags -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Farm IT" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    
+    <!-- Microsoft PWA Tags -->
+    <meta name="msapplication-TileColor" content="#4CAF50" />
+    <meta name="msapplication-TileImage" href="/icons/farm-it-logo-192.png" />
+    <meta name="msapplication-config" content="/browserconfig.xml" />
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Farm IT - Agricultural Intelligence Platform" />
+    <meta property="og:description" content="Comprehensive agricultural support platform for Kenyan farmers with intelligent crop management, market insights, and soil analytics." />
+    <meta property="og:image" content="/icons/farm-it-logo-512.png" />
+    <meta property="og:url" content="https://farm-it-corodrick89.replit.app" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Farm IT" />
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Farm IT - Agricultural Intelligence Platform" />
+    <meta name="twitter:description" content="Comprehensive agricultural support platform for Kenyan farmers" />
+    <meta name="twitter:image" content="/icons/farm-it-logo-512.png" />
+    
+    <!-- Additional PWA Meta -->
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="application-name" content="Farm IT" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    
+    <!-- PWA Service Worker Registration -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then((registration) => {
+              console.log('SW registered: ', registration);
+            })
+            .catch((registrationError) => {
+              console.log('SW registration failed: ', registrationError);
+            });
+        });
+      }
+    </script>
+  </body>
+</html>

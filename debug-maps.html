@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Google Maps Debug Test</title>
+    <style>
+        #map { height: 400px; width: 100%; }
+        .dropdown-test { position: absolute; top: 10px; left: 10px; z-index: 1000; background: white; padding: 10px; }
+        select { pointer-events: auto; }
+    </style>
+</head>
+<body>
+    <div class="dropdown-test">
+        <label>Test Dropdown:</label>
+        <select id="testSelect">
+            <option value="">Select option</option>
+            <option value="1">Option 1</option>
+            <option value="2">Option 2</option>
+        </select>
+    </div>
+    <div id="map"></div>
+    
+    <script>
+        function initMap() {
+            console.log('Google Maps initializing...');
+            const map = new google.maps.Map(document.getElementById('map'), {
+                center: { lat: -0.0236, lng: 37.9062 },
+                zoom: 7,
+                mapTypeId: google.maps.MapTypeId.SATELLITE
+            });
+            console.log('Google Maps initialized successfully');
+        }
+        
+        document.getElementById('testSelect').addEventListener('change', function(e) {
+            console.log('Dropdown changed to:', e.target.value);
+        });
+        
+        console.log('Google Maps API Key:', 'AIzaSyBjePY-HwKEvCw2M7VITfsjQWQvALDHXII');
+    </script>
+    
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBjePY-HwKEvCw2M7VITfsjQWQvALDHXII&callback=initMap"></script>
+</body>
+</html>

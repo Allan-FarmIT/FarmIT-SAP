@@ -1,0 +1,29 @@
+
+Farm IT Mobile App Installation Guide
+====================================
+
+📱 OPTION 1: Direct Web App Installation
+1. Open your Android browser
+2. Visit: https://ddb35d14-7e45-4ca0-8b9a-8afc80839ef8-00-1mis61z1r1xiu.worf.replit.dev
+3. Click menu (⋮) → "Add to Home Screen"
+4. Tap "Install" → "Add"
+
+🔗 OPTION 2: PWA Installation  
+1. Visit the Farm IT website on your phone
+2. Look for "Install App" banner at bottom
+3. Tap "Install" to add to home screen
+
+📦 OPTION 3: APK Generation (Advanced)
+1. Use Android Studio with the files in client/android/
+2. Build APK: ./gradlew assembleDebug
+3. Install generated APK file
+
+✅ Features Available:
+- Crop Management
+- Market Prices
+- Weather Data
+- Disease Detection
+- Farmer Social Network
+- Agricultural Advisory
+
+📞 Support: Contact Farm IT support team for installation help

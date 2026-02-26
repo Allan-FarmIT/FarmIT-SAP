@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Dropdown Test</title>
+    <style>
+        body { padding: 20px; font-family: Arial, sans-serif; }
+        .dropdown { margin: 20px 0; }
+        select { 
+            padding: 10px; 
+            border: 2px solid blue; 
+            background: white; 
+            cursor: pointer; 
+            pointer-events: auto;
+            z-index: 10000;
+            position: relative;
+        }
+        #map { 
+            height: 300px; 
+            width: 100%; 
+            background: #ccc; 
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+    <h1>Simple Dropdown Test</h1>
+    
+    <div class="dropdown">
+        <label>Test Dropdown (Above Map):</label>
+        <select id="testSelect" onchange="console.log('Dropdown changed to:', this.value); alert('Selected: ' + this.value);">
+            <option value="">Select a country</option>
+            <option value="kenya">Kenya</option>
+            <option value="uganda">Uganda</option>
+            <option value="tanzania">Tanzania</option>
+        </select>
+    </div>
+    
+    <div id="map">
+        <p style="padding: 20px; color: #666;">This represents the Google Maps container</p>
+    </div>
+    
+    <div class="dropdown">
+        <label>Test Dropdown (Below Map):</label>
+        <select id="testSelect2" onchange="console.log('Bottom dropdown changed to:', this.value); alert('Selected: ' + this.value);">
+            <option value="">Select a crop</option>
+            <option value="maize">Maize</option>
+            <option value="beans">Beans</option>
+            <option value="potatoes">Potatoes</option>
+        </select>
+    </div>
+    
+    <script>
+        console.log('Simple dropdown test page loaded');
+        console.log('Dropdown elements found:', document.querySelectorAll('select').length);
+    </script>
+</body>
+</html>

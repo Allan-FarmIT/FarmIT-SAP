@@ -1,0 +1,113 @@
+
+===============================================================================
+                    FARM PERFORMANCE & FINANCIAL RISK ANALYTICS
+                      AI-GENERATED REPORT USING SATELLITE DATA
+===============================================================================
+
+REPORT METADATA
+---------------
+Customer Name: Joseph Ndia
+Customer Reference: farmer_1755441940601_gcebxursk
+Farm Size: 1.8 acres
+Crop: Not specified
+Report Number: RPT_1755523803750_cebxursk
+Customer Contact: N/A
+Planting Date: N/A
+Variety: Standard variety
+Generation Date: 8/18/2025
+
+===============================================================================
+1. FINANCIAL VIABILITY
+===============================================================================
+
+Financial Performance Index (FPI): MODERATE
+FPI Score: 50%
+Status: Under Assessment
+
+Predicted yield: 1.32 kg/ac
+Total: 2,329 kg
+Benchmark yield: 3,000 kg/ac
+Benchmark total: 2,940 kg
+
+Analysis: The current productivity level shows moderate 
+performance with predicted yields of 1.32 kg/acre. 
+Based on satellite vegetation analysis and weather patterns, the farm is 
+performing within expected ranges.
+
+===============================================================================
+2. CROP MONITORING
+===============================================================================
+
+Crop Health: Excellent
+
+GROWTH PHASES:
+Phase 0-7 (Germination): 0.31
+Phase 8-30 (Seedling): 0.33
+Phase 31-70 (Vegetative): 0.14
+Phase 71-100 (Reproduction): 0.20
+Phase 101-115 (Grain Filling): 0.37
+Phase 116-130 (Maturity): 0.44
+
+VEGETATION INDICES:
+- Current NDVI reading: 0.879 (excellent vegetation health)
+- RECI chlorophyll index: 1.092 (moderate chlorophyll content)
+- Water stress indicator (NDMI): 0.309 (good moisture levels)
+
+===============================================================================
+3. WEATHER INSIGHTS
+===============================================================================
+
+7-DAY FORECAST:
+Date        Nature     Chance%  Rainfall  Humidity  Temp    UV
+11 Mar      Moderate   95       16mm      77%       24/19   2.7
+12 Mar      Patchy     86       4mm       70%       25/22   3.2
+13 Mar      Moderate   87       9mm       70%       25/22   2.5
+14 Mar      Moderate   87       9mm       73%       24/21   2.3
+15 Mar      Patchy     83       1.6mm     71%       25/21   6.0
+16 Mar      Patchy     86       2.8mm     68%       25/22   6.0
+17 Mar      Patchy     89       1.7mm     68%       25/21   6.0
+
+WEATHER ANALYSIS:
+- Rainfall: Moderate rainfall expected throughout the week with adequate moisture
+- Temperature: Temperatures remain within optimal range (21-23°C average)
+- Humidity: Humidity levels are appropriate (68-77%) for plant transpiration
+
+===============================================================================
+4. RISK & COMPLIANCE
+===============================================================================
+
+Overall Risk Level: Low
+
+Key Risk Factors:
+- Rain-fed agriculture increases weather dependency
+
+Mitigation Recommendations:
+- Implement water conservation techniques
+- Consider drought-resistant varieties
+- Monitor crop health regularly
+- Diversify cropping systems
+
+===============================================================================
+5. AI-POWERED RECOMMENDATIONS
+===============================================================================
+
+• [object Object]
+
+===============================================================================
+SIGNATURE SECTION
+===============================================================================
+
+ANALYST: FarmIT AI Assistant
+AGRONOMIST: FarmIT AI Assistant
+
+DISCLAIMER:
+The information presented through our platform is based on the best available 
+soil, crop, and climate data that is layered on a suite of state-of-the-art 
+artificial intelligence models. While we strive for accuracy, this tool provides 
+information and does not replace expert advice. Always double-check with trusted 
+sources, especially when making important decisions.
+
+===============================================================================
+Report generated on 8/18/2025, 1:30:03 PM
+FarmIT Agricultural Intelligence Platform
+===============================================================================
